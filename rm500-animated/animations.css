@@ -1,0 +1,258 @@
+/* =========================================================
+   RM 500 ANIMATED TIER — Motion, Gatefold & Ambient Layers
+   ========================================================= */
+
+body.is-locked {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* --- Click-to-Open Botanical Gatefold Overlay --- */
+.gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  transition: visibility 0s linear 1.15s;
+}
+
+.gate-overlay.is-open {
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.gate-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+  background:
+    radial-gradient(circle at center, rgba(248, 228, 217, 0.55), transparent 70%),
+    linear-gradient(160deg, #E7F0E5 0%, #FAF5F0 52%, #F5DDD1 100%);
+  transition: transform 1.15s cubic-bezier(0.76, 0, 0.24, 1);
+  box-shadow: inset 0 0 80px rgba(94, 118, 92, 0.12);
+}
+
+.gate-left {
+  left: 0;
+  border-right: 1px solid rgba(147, 172, 145, 0.35);
+}
+
+.gate-right {
+  right: 0;
+  border-left: 1px solid rgba(147, 172, 145, 0.35);
+}
+
+.gate-overlay.is-open .gate-left {
+  transform: translateX(-102%);
+}
+
+.gate-overlay.is-open .gate-right {
+  transform: translateX(102%);
+}
+
+.gate-center {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+  max-width: 420px;
+  transition: opacity 0.55s ease, transform 0.65s ease;
+}
+
+.gate-overlay.is-open .gate-center {
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+.gate-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--sage-600);
+  margin-bottom: 0.65rem;
+}
+
+.gate-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 7vw, 3.6rem);
+  color: var(--sage-800);
+  line-height: 1.1;
+  margin-bottom: 0.45rem;
+}
+
+.gate-date {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 2.25rem;
+}
+
+/* Wax Seal Open Button */
+.wax-seal-btn {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  background: radial-gradient(circle at 32% 30%, #EAB9A3, #C68369 65%, #A6654D 100%);
+  color: #FFFDFB;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 14px 32px rgba(166, 101, 77, 0.34),
+    inset 0 2px 6px rgba(255, 255, 255, 0.45);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: sealPulse 2.8s ease-in-out infinite;
+}
+
+.wax-seal-btn:hover {
+  transform: scale(1.07);
+  box-shadow:
+    0 18px 40px rgba(166, 101, 77, 0.42),
+    inset 0 2px 8px rgba(255, 255, 255, 0.55);
+}
+
+.wax-seal-letter {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  font-style: italic;
+  line-height: 1;
+}
+
+.wax-seal-hint {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+  opacity: 0.92;
+}
+
+@keyframes sealPulse {
+  0%, 100% {
+    box-shadow: 0 14px 32px rgba(166, 101, 77, 0.34), 0 0 0 0 rgba(216, 155, 130, 0.45);
+  }
+  50% {
+    box-shadow: 0 16px 36px rgba(166, 101, 77, 0.42), 0 0 0 16px rgba(216, 155, 130, 0);
+  }
+}
+
+/* --- Floating Petals Canvas --- */
+#petals-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 40;
+}
+
+/* --- Scroll Reveal Animations --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.12s; }
+.reveal-delay-2 { transition-delay: 0.24s; }
+.reveal-delay-3 { transition-delay: 0.36s; }
+
+/* --- Micro-Interactions & Hover Lift --- */
+.btn {
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(54, 71, 53, 0.14);
+}
+
+.detail-card,
+.countdown-box,
+.photo-frame {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.detail-card:hover,
+.countdown-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(54, 71, 53, 0.1);
+}
+
+.photo-inner img {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.photo-frame:hover .photo-inner img {
+  transform: scale(1.035);
+}
+
+/* --- Ambient Music Toggle --- */
+.music-toggle {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(147, 172, 145, 0.4);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  color: var(--sage-800);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(54, 71, 53, 0.12);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.music-toggle:hover {
+  transform: translateY(-2px);
+  background: #FFFFFF;
+}
+
+.eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.eq-bars span {
+  width: 2.5px;
+  height: 4px;
+  background: var(--peach-600);
+  border-radius: 2px;
+}
+
+.music-toggle.is-playing .eq-bars span:nth-child(1) { animation: eq 0.9s ease-in-out infinite; }
+.music-toggle.is-playing .eq-bars span:nth-child(2) { animation: eq 0.65s ease-in-out infinite 0.15s; }
+.music-toggle.is-playing .eq-bars span:nth-child(3) { animation: eq 0.8s ease-in-out infinite 0.3s; }
+
+@keyframes eq {
+  0%, 100% { height: 4px; }
+  50% { height: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .wax-seal-btn { animation: none; }
+}
