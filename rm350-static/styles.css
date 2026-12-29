@@ -1,0 +1,1129 @@
+/* =========================================================
+   THIVIYA & AKHILESH — RM 350 Static Indian Wedding Edition
+   Palette: Warm Ivory, Antique Gold, Lotus Pink & Parrot Green
+   Strictly STATIC (no animations, no entrance gate, no petals)
+   ========================================================= */
+
+:root {
+  /* Palette inspired by official invitation (invite.png) */
+  --ivory: #FCFBF8;
+  --ivory-warm: #F6F2E9;
+  --surface: #FFFFFF;
+
+  --gold-light: #DFC88E;
+  --gold-mid: #C5A059;
+  --gold-dark: #A68438;
+  --gold-border: rgba(166, 132, 56, 0.34);
+
+  --lotus-50: #FDF3F6;
+  --lotus-100: #F8DDE7;
+  --lotus: #D97296;
+  --lotus-dark: #B54D72;
+
+  --sage-50: #F2F6F1;
+  --sage-100: #E1EAE0;
+  --sage: #4E6E49;
+  --sage-dark: #374F33;
+
+  --ink: #2C2A25;
+  --ink-muted: #5F5B52;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-soft: 0 12px 34px rgba(102, 82, 36, 0.08);
+  --shadow-card: 0 6px 20px rgba(78, 110, 73, 0.06);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ivory);
+  color: var(--ink);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Decorative Antique Gold Strip (echoing invite.png top/bottom border) */
+.gold-border-strip {
+  width: 100%;
+  height: 14px;
+  background-color: var(--ivory-warm);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(166, 132, 56, 0.6) 0px,
+      rgba(166, 132, 56, 0.6) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    linear-gradient(
+      180deg,
+      var(--gold-dark) 0%,
+      var(--gold-dark) 2px,
+      transparent 2px,
+      transparent 12px,
+      var(--gold-mid) 12px,
+      var(--gold-mid) 14px
+    );
+  border-bottom: 1px solid var(--gold-border);
+}
+
+/* Double-line Gold Frame Helper */
+.double-gold-frame {
+  position: relative;
+  border: 1px solid var(--gold-mid);
+  box-shadow: var(--shadow-soft);
+}
+
+.double-gold-frame::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* Container & Sections */
+.container {
+  width: min(100% - 2.5rem, 960px);
+  margin-inline: auto;
+}
+
+.section {
+  padding: 4.75rem 0;
+  position: relative;
+}
+
+.section-tinted {
+  background: linear-gradient(180deg, var(--sage-50) 0%, var(--ivory) 55%, var(--lotus-50) 100%);
+}
+
+.section-border-top {
+  border-top: 1px solid var(--gold-border);
+}
+
+.section-border-y {
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
+}
+
+/* Typography Helpers */
+.eyebrow {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 0.7rem;
+  display: block;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 4.5vw, 3rem);
+  font-weight: 600;
+  color: var(--gold-dark);
+  line-height: 1.15;
+  margin-bottom: 0.85rem;
+}
+
+.section-subtitle {
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  max-width: 580px;
+  margin-inline: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Gold Ornamental Divider */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 1.65rem auto;
+  color: var(--lotus);
+}
+
+.ornament-line {
+  width: 72px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+}
+
+.ornament-lotus {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* Om Symbol */
+.om-symbol {
+  font-family: var(--font-serif);
+  font-size: 2.35rem;
+  line-height: 1;
+  color: var(--gold-dark);
+  margin-bottom: 0.4rem;
+}
+
+.om-symbol-sm {
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.25rem 4rem;
+  background:
+    radial-gradient(circle at 12% 16%, rgba(217, 114, 150, 0.12), transparent 38%),
+    radial-gradient(circle at 88% 82%, rgba(78, 110, 73, 0.12), transparent 40%),
+    radial-gradient(circle at 50% 0%, rgba(197, 160, 89, 0.12), transparent 45%),
+    var(--ivory);
+}
+
+.hero-card {
+  position: relative;
+  overflow: hidden;
+  max-width: 780px;
+  width: 100%;
+  background-color: var(--ivory);
+  border-radius: var(--radius-lg);
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 5vw, 3.5rem) clamp(4.25rem, 7vw, 5.25rem);
+}
+
+/* Ensure hero content sits cleanly above static floral & garland accents */
+.hero-card > :not(.hero-decor):not(.hero-garland) {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-garland {
+  position: absolute;
+  top: 0;
+  width: clamp(68px, 12vw, 108px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  opacity: 0.94;
+}
+
+.hero-garland-left {
+  left: 6px;
+}
+
+.hero-garland-right {
+  right: 6px;
+}
+
+.hero-decor {
+  position: absolute;
+  bottom: 0;
+  pointer-events: none;
+  user-select: none;
+  mix-blend-mode: multiply;
+  z-index: 1;
+}
+
+.hero-decor-left {
+  left: -14px;
+  width: clamp(145px, 27%, 240px);
+  height: auto;
+  opacity: 0.94;
+}
+
+.hero-decor-right {
+  right: -12px;
+  width: clamp(150px, 28%, 245px);
+  height: auto;
+  opacity: 0.92;
+}
+
+/* Cleanly cropped AT Monogram blended seamlessly onto ivory */
+.monogram-wrap {
+  width: 210px;
+  height: 132px;
+  margin: 0.15rem auto 0.6rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+.monogram-img {
+  width: 100%;
+  height: auto;
+  transform: scale(1.75) translateY(-1%);
+  transform-origin: center center;
+  mix-blend-mode: multiply;
+  object-fit: contain;
+}
+
+.hero-script {
+  font-family: var(--font-script);
+  font-size: clamp(2.4rem, 5.5vw, 3.35rem);
+  color: var(--gold-mid);
+  line-height: 1.15;
+  margin-bottom: 1.35rem;
+}
+
+.parents-block {
+  margin-bottom: 1rem;
+}
+
+.parents-groom {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+.parent-names {
+  font-family: var(--font-serif);
+  font-size: clamp(1.18rem, 2.4vw, 1.45rem);
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.invite-line {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+  margin-top: 0.45rem;
+  line-height: 1.65;
+}
+
+.son-of {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.15rem;
+}
+
+.hero-names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 1.15rem 0 0.75rem;
+}
+
+.couple-name {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--gold-dark);
+  line-height: 1.08;
+}
+
+.couple-with {
+  font-family: var(--font-script);
+  font-size: clamp(1.75rem, 3.5vw, 2.2rem);
+  font-weight: 400;
+  color: var(--lotus-dark);
+  line-height: 1;
+}
+
+.hero-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem 1.15rem;
+  padding: 0.8rem 1.45rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--gold-border);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--sage-dark);
+  margin-bottom: 1.85rem;
+}
+
+.hero-meta .dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--lotus);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.82rem 1.65rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--gold-dark);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: #8E6E2B;
+}
+
+.btn-soft {
+  background: var(--sage-50);
+  color: var(--sage-dark);
+  border-color: rgba(78, 110, 73, 0.35);
+}
+
+.btn-soft:hover {
+  background: var(--sage-100);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--gold-dark);
+  border-color: var(--gold-mid);
+}
+
+.btn-outline:hover {
+  background: var(--ivory-warm);
+}
+
+.btn-lotus {
+  background: var(--lotus-50);
+  color: var(--lotus-dark);
+  border-color: rgba(217, 114, 150, 0.5);
+}
+
+.btn-lotus:hover {
+  background: var(--lotus-100);
+}
+
+/* =========================================================
+   QUOTE & PHOTO FRAMES
+   ========================================================= */
+.quote-block {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto 2.75rem;
+  text-align: center;
+}
+
+.quote-with-mandala > :not(.mandala-bg) {
+  position: relative;
+  z-index: 2;
+}
+
+.mandala-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(220px, 46vw, 310px);
+  height: auto;
+  opacity: 0.42;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+/* Section Indian Motif Emblems (Elephants & Musical Instruments) */
+.motif-elephants {
+  display: block;
+  width: clamp(220px, 42vw, 310px);
+  height: auto;
+  margin: 0 auto 0.65rem;
+}
+
+.motif-instruments {
+  display: block;
+  width: clamp(170px, 32vw, 225px);
+  height: auto;
+  margin: 0 auto 0.55rem;
+}
+
+.ornament-divider-sm {
+  margin: 0 auto 0.9rem;
+}
+
+.quote-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.8vw, 1.78rem);
+  font-style: italic;
+  color: var(--sage-dark);
+  line-height: 1.5;
+}
+
+.photo-frame {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow-card);
+}
+
+.photo-inner {
+  overflow: hidden;
+  border-radius: calc(var(--radius-md) - 4px);
+  background: var(--ivory-warm);
+}
+
+.photo-landscape .photo-inner {
+  aspect-ratio: 16 / 10;
+}
+
+.photo-portrait .photo-inner {
+  aspect-ratio: 3 / 4;
+}
+
+.photo-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 0.3rem 0.15rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.photo-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--sage-dark);
+  background: var(--sage-50);
+  border: 1px solid rgba(78, 110, 73, 0.28);
+  padding: 0.34rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.photo-upload-btn:hover {
+  background: var(--sage-100);
+}
+
+/* =========================================================
+   COUNTDOWN TIMER
+   ========================================================= */
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(70px, 145px));
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.15rem;
+}
+
+.countdown-box {
+  background: var(--surface);
+  border: 1px solid var(--gold-mid);
+  border-top: 3px solid var(--gold-dark);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 0.75rem;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.countdown-num {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  color: var(--gold-dark);
+  line-height: 1;
+  display: block;
+}
+
+.countdown-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-top: 0.5rem;
+  display: block;
+}
+
+/* =========================================================
+   OFFICIAL INVITATION CARD SECTION
+   ========================================================= */
+.invite-card-wrap {
+  max-width: 520px;
+  margin: 2.25rem auto 0;
+  background: var(--surface);
+  padding: 18px;
+  border-radius: var(--radius-md);
+}
+
+.invite-card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+}
+
+.invite-card-actions {
+  margin-top: 1.75rem;
+}
+
+/* =========================================================
+   RECEPTION DETAILS CARDS
+   ========================================================= */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.4rem;
+  margin-top: 2.4rem;
+}
+
+.detail-card {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 2.1rem 1.65rem;
+  text-align: center;
+}
+
+.detail-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--lotus-50);
+  border: 1px solid rgba(217, 114, 150, 0.35);
+  color: var(--lotus-dark);
+  display: grid;
+  place-items: center;
+}
+
+.detail-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  color: var(--gold-dark);
+  margin-bottom: 0.4rem;
+}
+
+.detail-card p {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.detail-highlight {
+  font-weight: 600;
+  color: var(--sage-dark);
+  margin-top: 0.2rem;
+}
+
+.venue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2.15rem;
+}
+
+/* =========================================================
+   PROGRAMME ITINERARY TIMELINE
+   ========================================================= */
+.timeline {
+  max-width: 640px;
+  margin: 2.5rem auto 0;
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+  width: 1.5px;
+  background: linear-gradient(180deg, var(--gold-mid), var(--lotus), var(--sage));
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 1.7rem 1.5rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.62rem;
+  top: 7px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--gold-mid);
+  border: 2px solid var(--ivory);
+  box-shadow: 0 0 0 2px var(--lotus-100);
+}
+
+.timeline-time {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lotus-dark);
+}
+
+.timeline-title {
+  font-family: var(--font-serif);
+  font-size: 1.42rem;
+  color: var(--sage-dark);
+  margin: 0.15rem 0;
+}
+
+.timeline-desc {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+/* =========================================================
+   PORTRAIT GALLERY
+   ========================================================= */
+.portrait-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+  align-items: start;
+}
+
+.portrait-grid .photo-portrait:nth-child(2) {
+  margin-top: 2rem;
+}
+
+/* =========================================================
+   RSVP FORM (STATIC)
+   ========================================================= */
+.rsvp-card {
+  max-width: 640px;
+  margin: 2.25rem auto 0;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.85rem, 5vw, 3rem);
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sage-dark);
+  margin-bottom: 0.42rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(166, 132, 56, 0.34);
+  background: var(--ivory);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: var(--ink);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold-dark);
+  background: #FFFFFF;
+}
+
+.rsvp-status {
+  display: none;
+  margin-top: 0.5rem;
+  padding: 0.95rem 1.2rem;
+  border-radius: var(--radius-sm);
+  background: var(--sage-50);
+  border: 1px solid rgba(78, 110, 73, 0.35);
+  color: var(--sage-dark);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.rsvp-status.show {
+  display: block;
+}
+
+/* =========================================================
+   BLESSINGS & GIFT CARD
+   ========================================================= */
+.gift-card {
+  position: relative;
+  overflow: hidden;
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 5vw, 3rem) clamp(1.5rem, 4vw, 2.5rem) clamp(2.75rem, 5vw, 3.25rem);
+}
+
+.gift-card > :not(.gift-decor) {
+  position: relative;
+  z-index: 2;
+}
+
+.gift-decor {
+  position: absolute;
+  right: -10px;
+  bottom: -6px;
+  width: clamp(115px, 22%, 175px);
+  height: auto;
+  opacity: 0.72;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.gift-actions {
+  margin-top: 1.6rem;
+}
+
+/* =========================================================
+   WEDDING GIFT QR MODAL (STATIC)
+   ========================================================= */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(44, 42, 37, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: min(100%, 440px);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--ivory);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem 1.75rem 1.85rem;
+  text-align: center;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--gold-border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: var(--lotus-50);
+  color: var(--lotus-dark);
+}
+
+.modal-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-bottom: 0.45rem;
+}
+
+.modal-note {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.35rem;
+  line-height: 1.55;
+}
+
+.qr-box {
+  width: 220px;
+  min-height: 220px;
+  margin: 0 auto 1.25rem;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--gold-mid);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.qr-fallback {
+  width: 100%;
+  padding: 1.75rem 0.75rem;
+  border: 1px dashed var(--gold-mid);
+  border-radius: 8px;
+  background: var(--ivory-warm);
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.qr-fallback[hidden] {
+  display: none;
+}
+
+.qr-fallback-icon {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--lotus);
+  margin-bottom: 0.35rem;
+}
+
+.qr-fallback strong {
+  display: block;
+  color: var(--gold-dark);
+  margin-bottom: 0.35rem;
+}
+
+.qr-fallback code {
+  font-size: 0.76rem;
+  color: var(--sage-dark);
+  background: var(--surface);
+  padding: 0.12rem 0.4rem;
+  border-radius: 4px;
+}
+
+.bank-details {
+  background: var(--surface);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  text-align: left;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.bank-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+}
+
+.bank-label {
+  color: var(--ink-muted);
+}
+
+.bank-value {
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+}
+
+.bank-num {
+  color: var(--sage-dark);
+  letter-spacing: 0.04em;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.copy-status {
+  margin-top: 0.65rem;
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--sage);
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer {
+  padding: 0 0 3.25rem;
+  text-align: center;
+  background: var(--sage-dark);
+  color: var(--ivory);
+}
+
+.footer-gold-strip {
+  margin-bottom: 2.5rem;
+}
+
+.footer-om {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+
+.footer-monogram {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ivory);
+  margin-bottom: 0.45rem;
+}
+
+.footer p {
+  font-size: 0.86rem;
+  opacity: 0.88;
+  padding-inline: 1rem;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 700px) {
+  .section {
+    padding: 3.75rem 0;
+  }
+
+  .hero {
+    padding: 2.25rem 1rem 3rem;
+  }
+
+  .hero-garland {
+    width: 58px;
+    opacity: 0.78;
+  }
+
+  .hero-garland-left {
+    left: 2px;
+  }
+
+  .hero-garland-right {
+    right: 2px;
+  }
+
+  .hero-decor-left {
+    width: 120px;
+    left: -10px;
+    opacity: 0.75;
+  }
+
+  .hero-decor-right {
+    width: 125px;
+    right: -10px;
+    opacity: 0.75;
+  }
+
+  .gift-decor {
+    width: 95px;
+    opacity: 0.52;
+  }
+
+  .monogram-wrap {
+    width: 175px;
+    height: 112px;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 340px;
+    margin-inline: auto;
+  }
+
+  .portrait-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .portrait-grid .photo-portrait:nth-child(2) {
+    margin-top: 0;
+  }
+
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-caption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
