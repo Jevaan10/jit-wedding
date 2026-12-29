@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiviya &amp; Akhilesh — Wedding Invitation • 06 June 2027 (Signature Edition)</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <!-- ================= SCROLL PROGRESS BAR ================= -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ================= ROYAL LOGO LOADING & GATEFOLD COVER ================= -->
+  <div id="gate-overlay" class="gate-overlay" role="dialog" aria-modal="true" aria-label="Thiviya and Akhilesh Wedding Invitation Cover">
+    <!-- Left Sliding Door -->
+    <div class="gate-panel gate-left">
+      <div class="gate-inner-frame gate-frame-left" aria-hidden="true"></div>
+      <div class="gate-gold-edge gate-edge-left" aria-hidden="true"></div>
+      <!-- Swaying Garland on Cover -->
+      <svg class="gate-garland gate-garland-left" viewBox="0 0 110 260" fill="none" aria-hidden="true">
+        <line x1="34" y1="0" x2="34" y2="195" stroke="#C5A059" stroke-width="1.2"/>
+        <circle cx="34" cy="14" r="6" fill="#E89CB7"/><circle cx="34" cy="28" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="34" cy="42" r="6" fill="#D97296"/><circle cx="34" cy="56" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="34" cy="70" r="6" fill="#E89CB7"/><circle cx="34" cy="84" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <path d="M34 98 C22 94 18 86 20 82 C28 84 32 90 34 98Z" fill="#4E6E49" opacity="0.88"/>
+        <path d="M34 98 C46 94 50 86 48 82 C40 84 36 90 34 98Z" fill="#4E6E49" opacity="0.88"/>
+        <circle cx="34" cy="108" r="5.5" fill="#D97296"/><circle cx="34" cy="122" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="34" cy="136" r="5.8" fill="#E89CB7"/>
+        <path d="M34 150 C26 160 24 170 34 178 C44 170 42 160 34 150Z" fill="#D97296"/>
+        <path d="M34 154 C22 158 16 166 20 176 C28 174 32 166 34 154Z" fill="#E89CB7"/>
+        <path d="M34 154 C46 158 52 166 48 176 C40 174 36 166 34 154Z" fill="#E89CB7"/>
+        <line x1="34" y1="178" x2="34" y2="192" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="34" cy="194" r="2.8" fill="#C5A059"/>
+      </svg>
+      <img class="gate-floral gate-floral-left" src="images/decor-lotus-parrot.jpg" alt="" aria-hidden="true" />
+    </div>
+
+    <!-- Right Sliding Door -->
+    <div class="gate-panel gate-right">
+      <div class="gate-inner-frame gate-frame-right" aria-hidden="true"></div>
+      <div class="gate-gold-edge gate-edge-right" aria-hidden="true"></div>
+      <svg class="gate-garland gate-garland-right" viewBox="0 0 110 260" fill="none" aria-hidden="true">
+        <line x1="76" y1="0" x2="76" y2="195" stroke="#C5A059" stroke-width="1.2"/>
+        <circle cx="76" cy="14" r="6" fill="#E89CB7"/><circle cx="76" cy="28" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="76" cy="42" r="6" fill="#D97296"/><circle cx="76" cy="56" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="76" cy="70" r="6" fill="#E89CB7"/><circle cx="76" cy="84" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <path d="M76 98 C64 94 60 86 62 82 C70 84 74 90 76 98Z" fill="#4E6E49" opacity="0.88"/>
+        <path d="M76 98 C88 94 92 86 90 82 C82 84 78 90 76 98Z" fill="#4E6E49" opacity="0.88"/>
+        <circle cx="76" cy="108" r="5.5" fill="#D97296"/><circle cx="76" cy="122" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="76" cy="136" r="5.8" fill="#E89CB7"/>
+        <path d="M76 150 C68 160 66 170 76 178 C86 170 84 160 76 150Z" fill="#D97296"/>
+        <path d="M76 154 C64 158 58 166 62 176 C70 174 74 166 76 154Z" fill="#E89CB7"/>
+        <path d="M76 154 C88 158 94 166 90 176 C82 174 78 166 76 154Z" fill="#E89CB7"/>
+        <line x1="76" y1="178" x2="76" y2="192" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="76" cy="194" r="2.8" fill="#C5A059"/>
+      </svg>
+      <img class="gate-floral gate-floral-right" src="images/decor-lotus-corner.jpg" alt="" aria-hidden="true" />
+    </div>
+
+    <!-- Centerpiece: Couple's AT Monogram Logo Preloader + Open Trigger -->
+    <div class="gate-center">
+      <div class="gate-om" aria-hidden="true">ॐ</div>
+      <p class="gate-eyebrow">The Wedding Celebration Of</p>
+
+      <!-- Animated Logo Medallion (Uses client's official monogram.png!) -->
+      <div class="gate-logo-stage">
+        <svg class="gate-logo-ring" viewBox="0 0 220 220" aria-hidden="true">
+          <defs>
+            <path id="gate-circle-path" d="M110,110 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0" />
+          </defs>
+          <circle cx="110" cy="110" r="82" stroke="#C5A059" stroke-width="0.9" stroke-dasharray="3 5" fill="none" opacity="0.7"/>
+          <text class="gate-ring-text">
+            <textPath href="#gate-circle-path" startOffset="0%">
+              THIVIYA &amp; AKHILESH &bull; 06 &bull; 06 &bull; 2027 &bull; PORT DICKSON &bull;&nbsp;
+            </textPath>
+          </text>
+        </svg>
+
+        <div class="gate-logo-medallion">
+          <div class="gate-monogram-crop">
+            <img class="gate-monogram-img" src="images/monogram.png" alt="Thiviya and Akhilesh Official Monogram" />
+          </div>
+        </div>
+      </div>
+
+      <h1 class="gate-title">Thiviya <span class="gate-amp">&amp;</span> Akhilesh</h1>
+      <p class="gate-date">Sunday &bull; 06 June 2027 &bull; Majestic Hall</p>
+
+      <!-- Loading Progress Bar that Morphs into Open Button -->
+      <div id="gate-loader" class="gate-loader" aria-live="polite">
+        <div class="gate-loader-track">
+          <div class="gate-loader-fill"></div>
+        </div>
+        <span class="gate-loader-text">Preparing your royal invitation&hellip;</span>
+      </div>
+
+      <button id="open-invite-btn" class="open-seal-btn" type="button" aria-label="Open Wedding Invitation">
+        <span class="seal-btn-shimmer" aria-hidden="true"></span>
+        <span>Open Invitation</span>
+        <span class="seal-btn-arrow" aria-hidden="true">&#10022;</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING PETALS & DIYA SPARKLES CANVAS ================= -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- ================= OPTIONAL AMBIENT MUSIC PLAYER ================= -->
+  <audio id="bg-music" loop preload="none">
+    <source src="audio/bgm.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="Toggle Background Music">
+    <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span class="music-label">Music</span>
+  </button>
+
+  <!-- ================= FLOATING QUICK NAVIGATION DOCK ================= -->
+  <nav id="floating-nav" class="floating-nav" aria-label="Section Navigation">
+    <a href="#home" class="nav-pill is-active" data-section="home">Home</a>
+    <a href="#story" class="nav-pill" data-section="story">Story</a>
+    <a href="#invitation-card" class="nav-pill" data-section="invitation-card">Card</a>
+    <a href="#details" class="nav-pill" data-section="details">Details</a>
+    <a href="#itinerary" class="nav-pill" data-section="itinerary">Flow</a>
+    <a href="#gallery" class="nav-pill" data-section="gallery">Gallery</a>
+    <a href="#rsvp" class="nav-pill" data-section="rsvp">RSVP</a>
+  </nav>
+
+  <!-- ================= TOP GOLD BORDER ================= -->
+  <div class="gold-border-strip" aria-hidden="true"></div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header id="home" class="hero hero-luxury">
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-3" aria-hidden="true"></div>
+
+    <div class="hero-card hero-card-luxury double-gold-frame has-filigree" data-tilt>
+      <span class="filigree filigree-tl" aria-hidden="true"></span>
+      <span class="filigree filigree-tr" aria-hidden="true"></span>
+      <span class="filigree filigree-bl" aria-hidden="true"></span>
+      <span class="filigree filigree-br" aria-hidden="true"></span>
+      <!-- Gently Swaying Garlands & Glowing Brass Vilakku Lamps -->
+      <svg class="hero-garland hero-garland-left" viewBox="0 0 110 280" fill="none" aria-hidden="true">
+        <line x1="28" y1="0" x2="28" y2="210" stroke="#C5A059" stroke-width="1.2"/>
+        <circle cx="28" cy="14" r="6" fill="#E89CB7"/><circle cx="28" cy="14" r="2.2" fill="#FDF3F6"/>
+        <circle cx="28" cy="28" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="28" cy="40" r="6" fill="#D97296"/><circle cx="28" cy="40" r="2.2" fill="#F8DDE7"/>
+        <circle cx="28" cy="54" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="28" cy="66" r="6" fill="#E89CB7"/><circle cx="28" cy="66" r="2.2" fill="#FDF3F6"/>
+        <circle cx="28" cy="80" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <path d="M28 94 C16 90 12 82 14 78 C22 80 26 86 28 94Z" fill="#4E6E49" opacity="0.88"/>
+        <path d="M28 94 C40 90 44 82 42 78 C34 80 30 86 28 94Z" fill="#4E6E49" opacity="0.88"/>
+        <circle cx="28" cy="100" r="5.5" fill="#D97296"/><circle cx="28" cy="100" r="2" fill="#F8DDE7"/>
+        <circle cx="28" cy="113" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="28" cy="126" r="5.8" fill="#E89CB7"/><circle cx="28" cy="126" r="2" fill="#FDF3F6"/>
+        <circle cx="28" cy="139" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="28" cy="152" r="5.5" fill="#D97296"/>
+        <path d="M28 164 C20 174 18 184 28 192 C38 184 36 174 28 164Z" fill="#D97296"/>
+        <path d="M28 168 C16 172 10 180 14 190 C22 188 26 180 28 168Z" fill="#E89CB7"/>
+        <path d="M28 168 C40 172 46 180 42 190 C34 188 30 180 28 168Z" fill="#E89CB7"/>
+        <path d="M28 192 L28 204" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="28" cy="206" r="2.6" fill="#C5A059"/>
+        <!-- Hanging Antique Brass Vilakku / Diya Lamp -->
+        <line x1="76" y1="0" x2="76" y2="112" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="76" cy="24" r="2" fill="#C5A059"/>
+        <circle cx="76" cy="52" r="2" fill="#C5A059"/>
+        <circle cx="76" cy="80" r="2" fill="#C5A059"/>
+        <circle cx="76" cy="116" r="6" fill="#C5A059" stroke="#A68438" stroke-width="0.9"/>
+        <circle cx="76" cy="116" r="2.2" fill="#FCFBF8"/>
+        <line x1="72" y1="121" x2="60" y2="144" stroke="#A68438" stroke-width="0.9"/>
+        <line x1="80" y1="121" x2="92" y2="144" stroke="#A68438" stroke-width="0.9"/>
+        <g class="diya-flame">
+          <circle cx="76" cy="136" r="10" fill="rgba(238, 186, 76, 0.24)"/>
+          <path d="M76 126 C71.5 133 71.5 139 76 141 C80.5 139 80.5 133 76 126Z" fill="#E5B24C"/>
+          <path d="M76 131.5 C73.8 135 73.8 138 76 139.5 C78.2 138 78.2 135 76 131.5Z" fill="#FFF7DC"/>
+        </g>
+        <path d="M52 144 Q76 156 100 144 Q94 140 76 141 Q58 140 52 144Z" fill="#C5A059" stroke="#A68438" stroke-width="0.9"/>
+        <path d="M63 148 Q76 164 89 148 Z" fill="#A68438"/>
+        <path d="M73 158 L79 158 L76 168 Z" fill="#C5A059"/>
+        <circle cx="76" cy="170" r="2.2" fill="#A68438"/>
+      </svg>
+
+      <svg class="hero-garland hero-garland-right" viewBox="0 0 110 280" fill="none" aria-hidden="true">
+        <line x1="82" y1="0" x2="82" y2="210" stroke="#C5A059" stroke-width="1.2"/>
+        <circle cx="82" cy="14" r="6" fill="#E89CB7"/><circle cx="82" cy="14" r="2.2" fill="#FDF3F6"/>
+        <circle cx="82" cy="28" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="82" cy="40" r="6" fill="#D97296"/><circle cx="82" cy="40" r="2.2" fill="#F8DDE7"/>
+        <circle cx="82" cy="54" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="82" cy="66" r="6" fill="#E89CB7"/><circle cx="82" cy="66" r="2.2" fill="#FDF3F6"/>
+        <circle cx="82" cy="80" r="5" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <path d="M82 94 C70 90 66 82 68 78 C76 80 80 86 82 94Z" fill="#4E6E49" opacity="0.88"/>
+        <path d="M82 94 C94 90 98 82 96 78 C88 80 84 86 82 94Z" fill="#4E6E49" opacity="0.88"/>
+        <circle cx="82" cy="100" r="5.5" fill="#D97296"/><circle cx="82" cy="100" r="2" fill="#F8DDE7"/>
+        <circle cx="82" cy="113" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="82" cy="126" r="5.8" fill="#E89CB7"/><circle cx="82" cy="126" r="2" fill="#FDF3F6"/>
+        <circle cx="82" cy="139" r="4.8" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+        <circle cx="82" cy="152" r="5.5" fill="#D97296"/>
+        <path d="M82 164 C74 174 72 184 82 192 C92 184 90 174 82 164Z" fill="#D97296"/>
+        <path d="M82 168 C70 172 64 180 68 190 C76 188 80 180 82 168Z" fill="#E89CB7"/>
+        <path d="M82 168 C94 172 100 180 96 190 C88 188 84 180 82 168Z" fill="#E89CB7"/>
+        <path d="M82 192 L82 204" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="82" cy="206" r="2.6" fill="#C5A059"/>
+        <line x1="34" y1="0" x2="34" y2="112" stroke="#A68438" stroke-width="1.2"/>
+        <circle cx="34" cy="24" r="2" fill="#C5A059"/>
+        <circle cx="34" cy="52" r="2" fill="#C5A059"/>
+        <circle cx="34" cy="80" r="2" fill="#C5A059"/>
+        <circle cx="34" cy="116" r="6" fill="#C5A059" stroke="#A68438" stroke-width="0.9"/>
+        <circle cx="34" cy="116" r="2.2" fill="#FCFBF8"/>
+        <line x1="30" y1="121" x2="18" y2="144" stroke="#A68438" stroke-width="0.9"/>
+        <line x1="38" y1="121" x2="50" y2="144" stroke="#A68438" stroke-width="0.9"/>
+        <g class="diya-flame diya-flame-delay">
+          <circle cx="34" cy="136" r="10" fill="rgba(238, 186, 76, 0.24)"/>
+          <path d="M34 126 C29.5 133 29.5 139 34 141 C38.5 139 38.5 133 34 126Z" fill="#E5B24C"/>
+          <path d="M34 131.5 C31.8 135 31.8 138 34 139.5 C36.2 138 36.2 135 34 131.5Z" fill="#FFF7DC"/>
+        </g>
+        <path d="M10 144 Q34 156 58 144 Q52 140 34 141 Q16 140 10 144Z" fill="#C5A059" stroke="#A68438" stroke-width="0.9"/>
+        <path d="M21 148 Q34 164 47 148 Z" fill="#A68438"/>
+        <path d="M31 158 L37 158 L34 168 Z" fill="#C5A059"/>
+        <circle cx="34" cy="170" r="2.2" fill="#A68438"/>
+      </svg>
+
+      <div class="om-symbol om-glow hero-stagger" style="--stagger: 1" aria-label="Om symbol">ॐ</div>
+
+      <div class="monogram-wrap monogram-shimmer hero-stagger" style="--stagger: 2">
+        <img class="monogram-img" src="images/monogram.png" alt="Thiviya and Akhilesh AT Monogram" />
+      </div>
+
+      <p class="hero-script hero-stagger" style="--stagger: 3">Wedding Invitation</p>
+
+      <div class="parents-block hero-stagger" style="--stagger: 4">
+        <p class="parent-names">Mr. Ramesh &amp; Mrs. Vickneswary</p>
+        <p class="invite-line">
+          Cordially invite you to celebrate the<br />
+          auspicious union of their beloved daughter
+        </p>
+      </div>
+
+      <h1 class="hero-names hero-stagger" style="--stagger: 5">
+        <span class="couple-name gold-shimmer-text">THIVIYA</span>
+        <span class="couple-with">with</span>
+        <span class="couple-name gold-shimmer-text">AKHILESH</span>
+      </h1>
+
+      <div class="parents-block parents-groom hero-stagger" style="--stagger: 6">
+        <p class="son-of">son of</p>
+        <p class="parent-names">Mr. Sujit Kumar &amp; Mrs. Sudha Menon</p>
+      </div>
+
+      <div class="ornament-divider hero-stagger" style="--stagger: 6" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <span class="ornament-lotus">&#10047;</span>
+        <span class="ornament-line"></span>
+      </div>
+
+      <div class="hero-meta hero-stagger" style="--stagger: 7">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>Sunday, 06 June 2027</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>7:00 PM &ndash; 9:00 PM</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Majestic Hall, Port Dickson</span>
+      </div>
+
+      <div class="hero-actions hero-stagger" style="--stagger: 8">
+        <a href="#rsvp" class="btn btn-primary btn-shimmer">RSVP Now</a>
+        <a href="#details" class="btn btn-soft">Venue &amp; Details</a>
+      </div>
+
+      <!-- Watercolor Floral & Parrot Corner Art -->
+      <img class="hero-decor hero-decor-left" src="images/decor-lotus-parrot.jpg" alt="" aria-hidden="true" />
+      <img class="hero-decor hero-decor-right" src="images/decor-lotus-corner.jpg" alt="" aria-hidden="true" />
+    </div>
+
+    <a href="#save-the-date" class="scroll-cue" aria-label="Scroll to invitation details">
+      <span>Scroll</span>
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+    </a>
+  </header>
+
+  <!-- ================= QUOTE & LANDSCAPE PHOTO ================= -->
+  <section id="save-the-date" class="section section-border-top">
+    <div class="container">
+      <div class="quote-block quote-with-mandala reveal">
+        <svg class="mandala-bg mandala-spin" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+          <circle cx="120" cy="120" r="108" stroke="#C5A059" stroke-width="0.9" stroke-dasharray="3 4"/>
+          <circle cx="120" cy="120" r="90" stroke="#A68438" stroke-width="0.8"/>
+          <circle cx="120" cy="120" r="64" stroke="#D97296" stroke-width="0.8" opacity="0.7"/>
+          <circle cx="120" cy="120" r="36" stroke="#4E6E49" stroke-width="0.8" opacity="0.6"/>
+          <g stroke="#C5A059" stroke-width="0.85" fill="#F8DDE7" fill-opacity="0.34">
+            <path d="M120 14 C132 42 132 58 120 74 C108 58 108 42 120 14Z"/>
+            <path d="M120 226 C132 198 132 182 120 166 C108 182 108 198 120 226Z"/>
+            <path d="M14 120 C42 108 58 108 74 120 C58 132 42 132 14 120Z"/>
+            <path d="M226 120 C198 108 182 108 166 120 C182 132 198 132 226 120Z"/>
+            <path d="M45 45 C72 56 84 68 88 88 C68 84 56 72 45 45Z"/>
+            <path d="M195 45 C168 56 156 68 152 88 C172 84 184 72 195 45Z"/>
+            <path d="M45 195 C72 184 84 172 88 152 C68 156 56 168 45 195Z"/>
+            <path d="M195 195 C168 184 156 172 152 152 C172 156 184 168 195 195Z"/>
+          </g>
+          <g fill="#4E6E49" opacity="0.45">
+            <circle cx="120" cy="12" r="2.6"/><circle cx="120" cy="228" r="2.6"/>
+            <circle cx="12" cy="120" r="2.6"/><circle cx="228" cy="120" r="2.6"/>
+          </g>
+        </svg>
+        <span class="eyebrow">Save The Date</span>
+        <p class="quote-text">
+          &ldquo;Two hearts, one auspicious journey, and a lifetime of cherished memories beginning with the blessings of family and loved ones.&rdquo;
+        </p>
+        <div class="ornament-divider" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <span class="ornament-lotus">&#10047;</span>
+          <span class="ornament-line"></span>
+        </div>
+      </div>
+
+      <!-- Reserved Slot 1: Landscape Pre-Wedding Photo -->
+      <figure class="photo-frame photo-frame-luxury photo-landscape reveal reveal-delay-1" data-lightbox-index="0">
+        <div class="photo-inner">
+          <img id="img-landscape" src="images/landscape-placeholder.jpeg" alt="Pre-wedding landscape portrait" />
+          <div class="photo-zoom-hint" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>View Fullscreen</span>
+          </div>
+        </div>
+        <figcaption class="photo-caption">
+          <span>Pre-Wedding Feature &bull; Landscape (16:10)</span>
+          <label class="photo-upload-btn" data-no-lightbox>
+            Test Sample Photo
+            <input type="file" accept="image/*" hidden data-photo-input="img-landscape" />
+          </label>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= OUR JOURNEY — ALTERNATING LOVE STORY ================= -->
+  <section id="story" class="section section-tinted section-border-y">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="eyebrow">Our Journey</span>
+        <h2 class="section-title">Love Story</h2>
+        <p class="section-subtitle">
+          Every cherished chapter that brought Thiviya &amp; Akhilesh gracefully to this auspicious union.
+        </p>
+      </div>
+
+      <div id="story-timeline" class="story-timeline">
+        <div class="story-spine" aria-hidden="true">
+          <div id="story-spine-fill" class="story-spine-fill"></div>
+        </div>
+
+        <!-- Milestone 1 (Left) -->
+        <div class="story-row story-left">
+          <div class="story-node" aria-hidden="true"><span></span></div>
+          <article class="story-milestone double-gold-frame reveal reveal-left">
+            <span class="story-date-badge">Chapter I &bull; 2023</span>
+            <h3>First Met</h3>
+            <p>
+              What began as a warm introduction among friends soon turned into effortless conversations, shared smiles, and a spark neither of us expected.
+            </p>
+          </article>
+        </div>
+
+        <!-- Milestone 2 (Right) -->
+        <div class="story-row story-right">
+          <div class="story-node" aria-hidden="true"><span></span></div>
+          <article class="story-milestone double-gold-frame reveal reveal-right reveal-delay-1">
+            <span class="story-date-badge">Chapter II &bull; 2024</span>
+            <h3>First Date</h3>
+            <p>
+              An evening over coffee, endless laughter, and stories that stretched late into the night—where hours felt like minutes.
+            </p>
+          </article>
+        </div>
+
+        <!-- Milestone 3 (Left) -->
+        <div class="story-row story-left">
+          <div class="story-node" aria-hidden="true"><span></span></div>
+          <article class="story-milestone story-milestone-featured double-gold-frame reveal reveal-left reveal-delay-1">
+            <span class="story-date-badge">Chapter III &bull; 2026</span>
+            <h3>The Proposal</h3>
+            <p>
+              Under soft golden light surrounded by blessings and quiet promises, one heartfelt question was met with the happiest &ldquo;Yes.&rdquo;
+            </p>
+          </article>
+        </div>
+
+        <!-- Milestone 4 (Right) -->
+        <div class="story-row story-right">
+          <div class="story-node" aria-hidden="true"><span></span></div>
+          <article class="story-milestone double-gold-frame reveal reveal-right reveal-delay-2">
+            <span class="story-date-badge">Chapter IV &bull; 06 June 2027</span>
+            <h3>Forever Begins</h3>
+            <p>
+              Surrounded by our beloved families at Majestic Hall, Port Dickson, we begin our sacred journey together as husband and wife.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COUNTDOWN ================= -->
+  <section class="section text-center">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Counting Down To Forever</span>
+        <h2 class="section-title">Sunday, 06 June 2027</h2>
+        <p class="section-subtitle">
+          We look forward to welcoming you for an auspicious evening of blessings, dining, and celebration in Port Dickson.
+        </p>
+      </div>
+
+      <div class="countdown-grid">
+        <div class="countdown-box countdown-luxury reveal reveal-delay-1">
+          <span id="cd-days" class="countdown-num">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box countdown-luxury reveal reveal-delay-1">
+          <span id="cd-hours" class="countdown-num">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box countdown-luxury reveal reveal-delay-2">
+          <span id="cd-mins" class="countdown-num">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-box countdown-luxury reveal reveal-delay-3">
+          <span id="cd-secs" class="countdown-num">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="countdown-progress-wrap reveal reveal-delay-3" aria-hidden="true">
+        <div class="countdown-progress-meta">
+          <span>Journey to Our Auspicious Day</span>
+          <span id="cd-progress-label">Loading...</span>
+        </div>
+        <div class="countdown-progress-track">
+          <div id="cd-progress-fill" class="countdown-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OFFICIAL INVITATION CARD ================= -->
+  <section id="invitation-card" class="section section-tinted section-border-y">
+    <div class="container text-center">
+      <div class="reveal">
+        <span class="eyebrow">Official Keepsake</span>
+        <h2 class="section-title">Official Invitation Card</h2>
+        <p class="section-subtitle">
+          Tap the card to view in fullscreen, or download a copy to keep on your device.
+        </p>
+      </div>
+
+      <figure class="invite-card-wrap double-gold-frame has-filigree photo-frame-luxury reveal reveal-delay-1" data-lightbox-index="3">
+        <span class="filigree filigree-tl" aria-hidden="true"></span>
+        <span class="filigree filigree-tr" aria-hidden="true"></span>
+        <span class="filigree filigree-bl" aria-hidden="true"></span>
+        <span class="filigree filigree-br" aria-hidden="true"></span>
+        <img class="invite-card-img" src="images/invite.png" alt="Official Wedding Invitation Card of Thiviya and Akhilesh" />
+        <figcaption class="sr-only">Official Invitation Card &bull; Thiviya &amp; Akhilesh</figcaption>
+      </figure>
+
+      <div class="invite-card-actions reveal reveal-delay-2">
+        <a class="btn btn-primary btn-shimmer" href="images/invite.png" download="Thiviya-Akhilesh-Wedding-Invitation.png">
+          Download Invitation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RECEPTION DETAILS ================= -->
+  <section id="details" class="section">
+    <div class="container text-center">
+      <div class="reveal">
+        <!-- Ceremonial Indian Royal Elephants Emblem (Gentle Breathe) -->
+        <svg class="motif-elephants motif-float" viewBox="0 0 320 96" fill="none" aria-hidden="true">
+          <path d="M160 52 C152 62 152 74 160 80 C168 74 168 62 160 52Z" fill="#D97296"/>
+          <path d="M160 58 C146 60 140 68 144 78 C152 78 158 70 160 58Z" fill="#E89CB7"/>
+          <path d="M160 58 C174 60 180 68 176 78 C168 78 162 70 160 58Z" fill="#E89CB7"/>
+          <path d="M148 80 Q160 86 172 80" stroke="#4E6E49" stroke-width="2" stroke-linecap="round"/>
+
+          <g transform="translate(22, 8)">
+            <rect x="26" y="54" width="12" height="22" rx="4" fill="#6F866B"/>
+            <rect x="44" y="56" width="10" height="20" rx="4" fill="#5D7459"/>
+            <rect x="64" y="54" width="12" height="22" rx="4" fill="#6F866B"/>
+            <path d="M16 42 Q8 54 12 68" stroke="#5D7459" stroke-width="2.4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="40" rx="34" ry="22" fill="#7C9478"/>
+            <circle cx="88" cy="34" r="17" fill="#7C9478"/>
+            <path d="M100 38 C114 38 122 28 118 14 C116 9 111 10 112 16 C113 24 108 30 98 30" stroke="#6F866B" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+            <path d="M98 42 Q108 42 112 36" stroke="#FCFBF8" stroke-width="2.6" stroke-linecap="round"/>
+            <ellipse cx="78" cy="34" rx="8" ry="12" fill="#637A5F"/>
+            <circle cx="93" cy="29" r="1.8" fill="#2C2A25"/>
+            <path d="M26 26 Q52 16 74 28 L72 52 Q50 48 28 52 Z" fill="#F8DDE7" stroke="#C5A059" stroke-width="1.6"/>
+            <path d="M32 30 Q52 22 68 32" stroke="#D97296" stroke-width="1.2"/>
+            <circle cx="50" cy="38" r="4" fill="#C5A059"/>
+            <path d="M84 18 L92 14 L98 20" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="91" cy="22" r="2.2" fill="#DFC88E"/>
+            <line x1="25" y1="71" x2="39" y2="71" stroke="#C5A059" stroke-width="2"/>
+            <line x1="63" y1="71" x2="77" y2="71" stroke="#C5A059" stroke-width="2"/>
+          </g>
+
+          <g transform="translate(298, 8) scale(-1, 1)">
+            <rect x="26" y="54" width="12" height="22" rx="4" fill="#6F866B"/>
+            <rect x="44" y="56" width="10" height="20" rx="4" fill="#5D7459"/>
+            <rect x="64" y="54" width="12" height="22" rx="4" fill="#6F866B"/>
+            <path d="M16 42 Q8 54 12 68" stroke="#5D7459" stroke-width="2.4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="40" rx="34" ry="22" fill="#7C9478"/>
+            <circle cx="88" cy="34" r="17" fill="#7C9478"/>
+            <path d="M100 38 C114 38 122 28 118 14 C116 9 111 10 112 16 C113 24 108 30 98 30" stroke="#6F866B" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+            <path d="M98 42 Q108 42 112 36" stroke="#FCFBF8" stroke-width="2.6" stroke-linecap="round"/>
+            <ellipse cx="78" cy="34" rx="8" ry="12" fill="#637A5F"/>
+            <circle cx="93" cy="29" r="1.8" fill="#2C2A25"/>
+            <path d="M26 26 Q52 16 74 28 L72 52 Q50 48 28 52 Z" fill="#F8DDE7" stroke="#C5A059" stroke-width="1.6"/>
+            <path d="M32 30 Q52 22 68 32" stroke="#D97296" stroke-width="1.2"/>
+            <circle cx="50" cy="38" r="4" fill="#C5A059"/>
+            <path d="M84 18 L92 14 L98 20" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="91" cy="22" r="2.2" fill="#DFC88E"/>
+            <line x1="25" y1="71" x2="39" y2="71" stroke="#C5A059" stroke-width="2"/>
+            <line x1="63" y1="71" x2="77" y2="71" stroke="#C5A059" stroke-width="2"/>
+          </g>
+        </svg>
+
+        <span class="eyebrow">The Celebration</span>
+        <h2 class="section-title">Venue &amp; Dress Code</h2>
+        <p class="section-subtitle">
+          Everything you need to plan an effortless and graceful evening with us in Port Dickson.
+        </p>
+      </div>
+
+      <div class="celebration-grid">
+        <!-- Venue Couture Card -->
+        <article class="couture-card venue-couture-card double-gold-frame has-filigree reveal reveal-delay-1">
+          <span class="filigree filigree-tl" aria-hidden="true"></span>
+          <span class="filigree filigree-tr" aria-hidden="true"></span>
+          <span class="filigree filigree-bl" aria-hidden="true"></span>
+          <span class="filigree filigree-br" aria-hidden="true"></span>
+
+          <div class="detail-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <span class="couture-kicker">Reception Venue</span>
+          <h3 class="couture-title">Majestic Hall</h3>
+          <p class="couture-sub">Port Dickson, Negeri Sembilan</p>
+
+          <div class="couture-divider" aria-hidden="true"></div>
+
+          <div class="couture-datetime">
+            <span class="couture-date">Sunday, 06 June 2027</span>
+            <span class="couture-time">7:00 PM &ndash; 9:00 PM</span>
+          </div>
+
+          <div class="venue-actions venue-actions-compact">
+            <a class="btn btn-primary btn-shimmer" href="https://www.google.com/maps/search/?api=1&query=Majestic+Hall+Port+Dickson" target="_blank" rel="noopener noreferrer">
+              Google Maps
+            </a>
+            <a class="btn btn-soft" href="https://waze.com/ul?q=Majestic%20Hall%20Port%20Dickson" target="_blank" rel="noopener noreferrer">
+              Waze
+            </a>
+            <button id="copy-address-btn" type="button" class="btn btn-outline" data-address="Majestic Hall, Port Dickson, Negeri Sembilan, Malaysia">
+              Copy Address
+            </button>
+            <button id="add-to-calendar" type="button" class="btn btn-outline">
+              Add to Calendar
+            </button>
+          </div>
+        </article>
+
+        <!-- Dress Code & Suggested Color Palette Card -->
+        <article class="couture-card dresscode-card double-gold-frame has-filigree reveal reveal-delay-2">
+          <span class="filigree filigree-tl" aria-hidden="true"></span>
+          <span class="filigree filigree-tr" aria-hidden="true"></span>
+          <span class="filigree filigree-bl" aria-hidden="true"></span>
+          <span class="filigree filigree-br" aria-hidden="true"></span>
+
+          <div class="detail-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </div>
+          <span class="couture-kicker">Guest Attire</span>
+          <h3 class="couture-title">Formal / Traditional Indian Attire</h3>
+          <p class="couture-sub">Sarees, kurtas, lenghas, evening gowns, or suits warmly welcomed.</p>
+
+          <div class="couture-divider" aria-hidden="true"></div>
+
+          <p class="palette-heading">Suggested Color Palette</p>
+          <div class="palette-swatches" role="list" aria-label="Suggested wedding attire color palette">
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-ivory" aria-hidden="true"></span>
+              <span class="swatch-label">Ivory</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-gold" aria-hidden="true"></span>
+              <span class="swatch-label">Antique Gold</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-lotus" aria-hidden="true"></span>
+              <span class="swatch-label">Lotus Pink</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-sage" aria-hidden="true"></span>
+              <span class="swatch-label">Sage Green</span>
+            </div>
+            <div class="swatch-item" role="listitem">
+              <span class="swatch-circle swatch-parrot" aria-hidden="true"></span>
+              <span class="swatch-label">Parrot Green</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="celebration-gift-cta reveal reveal-delay-3">
+        <button type="button" class="btn btn-lotus btn-shimmer" data-open-gift-modal>
+          Send a Wedding Gift (QR)
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EVENING SCHEDULE (SCROLL-DRAWING TIMELINE) ================= -->
+  <section id="itinerary" class="section section-tinted section-border-y">
+    <div class="container">
+      <div class="text-center reveal">
+        <!-- Traditional South Indian Wedding Instruments Emblem -->
+        <svg class="motif-instruments motif-float-slow" viewBox="0 0 220 96" fill="none" aria-hidden="true">
+          <g transform="rotate(-18 110 48)">
+            <path d="M40 42 L152 38 L168 28 L172 58 L152 48 L40 46 Z" fill="#C5A059" stroke="#A68438" stroke-width="1"/>
+            <rect x="42" y="42.5" width="7" height="3" rx="1" fill="#A68438"/>
+            <circle cx="72" cy="43.5" r="2" fill="#5F471A"/>
+            <circle cx="84" cy="43.5" r="2" fill="#5F471A"/>
+            <circle cx="96" cy="43.5" r="2" fill="#5F471A"/>
+            <circle cx="108" cy="43.5" r="2" fill="#5F471A"/>
+            <circle cx="120" cy="43.5" r="2" fill="#5F471A"/>
+            <line x1="150" y1="38" x2="150" y2="48" stroke="#FCFBF8" stroke-width="1.3"/>
+            <ellipse cx="170" cy="43" rx="3" ry="15" fill="#DFC88E" stroke="#A68438" stroke-width="1"/>
+          </g>
+          <g transform="translate(64, 34)">
+            <path d="M6 16 Q2 32 10 44 L44 44 Q52 32 48 16 Z" fill="#9E7647" stroke="#A68438" stroke-width="1.1"/>
+            <ellipse cx="27" cy="16" rx="22" ry="8" fill="#FCFBF8" stroke="#A68438" stroke-width="1.5"/>
+            <ellipse cx="27" cy="16" rx="10" ry="3.8" fill="#3B352D"/>
+            <path d="M12 22 L16 42 M22 24 L24 42 M32 24 L30 42 M42 22 L38 42" stroke="#DFC88E" stroke-width="1.2"/>
+          </g>
+          <g transform="translate(116, 42)">
+            <path d="M4 12 Q2 24 8 34 L34 34 Q40 24 38 12 Z" fill="#B88E56" stroke="#A68438" stroke-width="1"/>
+            <ellipse cx="21" cy="12" rx="18" ry="6.5" fill="#FCFBF8" stroke="#A68438" stroke-width="1.4"/>
+            <ellipse cx="21" cy="12" rx="8" ry="3" fill="#3B352D"/>
+            <path d="M10 17 L13 32 M21 19 L21 32 M32 17 L29 32" stroke="#DFC88E" stroke-width="1.1"/>
+          </g>
+          <path d="M44 74 C36 68 38 60 48 62 C52 68 48 74 44 74Z" fill="#E89CB7"/>
+          <path d="M174 72 C184 68 186 58 176 58 C170 62 170 70 174 72Z" fill="#D97296"/>
+          <circle cx="158" cy="78" r="3" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+          <circle cx="58" cy="78" r="2.6" fill="#FFFFFF" stroke="#DFC88E" stroke-width="0.7"/>
+          <path d="M36 60 C28 56 26 48 30 46 C36 48 38 54 36 60Z" fill="#4E6E49" opacity="0.78"/>
+          <path d="M182 54 C190 50 192 42 188 40 C182 42 180 48 182 54Z" fill="#4E6E49" opacity="0.78"/>
+        </svg>
+
+        <span class="eyebrow">Evening Flow</span>
+        <h2 class="section-title">Programme Itinerary</h2>
+        <p class="section-subtitle">
+          A gentle glimpse of how the celebration evening will unfold.
+        </p>
+      </div>
+
+      <div id="timeline-track" class="timeline timeline-animated">
+        <div class="timeline-progress-line" aria-hidden="true"></div>
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <span class="timeline-time">7:00 PM</span>
+          <h3 class="timeline-title">Guest Arrival &amp; Photo Corner</h3>
+          <p class="timeline-desc">Welcome blessings, seating, and cherished photos with family and friends.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-2">
+          <span class="timeline-time">7:30 PM</span>
+          <h3 class="timeline-title">Grand Entrance of the Couple</h3>
+          <p class="timeline-desc">Welcoming Thiviya &amp; Akhilesh into Majestic Hall.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-2">
+          <span class="timeline-time">8:00 PM</span>
+          <h3 class="timeline-title">Reception Dinner &amp; Blessings</h3>
+          <p class="timeline-desc">Evening banquet, heartfelt wishes, and family toasts.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-3">
+          <span class="timeline-time">8:45 PM</span>
+          <h3 class="timeline-title">Group Portraits &amp; Farewell</h3>
+          <p class="timeline-desc">Capturing lasting memories before concluding at 9:00 PM.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PORTRAIT GALLERY ================= -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="eyebrow">Pre-Wedding Gallery</span>
+        <h2 class="section-title">Moments Together</h2>
+        <p class="section-subtitle">
+          Tap any frame to open the fullscreen lightbox viewer. Use the preview buttons to test sample portraits.
+        </p>
+      </div>
+
+      <div class="portrait-grid">
+        <figure class="photo-frame photo-frame-luxury photo-portrait reveal reveal-delay-1" data-lightbox-index="1">
+          <div class="photo-inner">
+            <img id="img-portrait-1" src="images/portrait-1-placeholder.jpeg" alt="Pre-wedding portrait photo 1" />
+            <div class="photo-zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption class="photo-caption">
+            <span>Portrait Frame 01 (3:4)</span>
+            <label class="photo-upload-btn" data-no-lightbox>
+              Test Sample Photo
+              <input type="file" accept="image/*" hidden data-photo-input="img-portrait-1" />
+            </label>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-frame photo-frame-luxury photo-portrait reveal reveal-delay-2" data-lightbox-index="2">
+          <div class="photo-inner">
+            <img id="img-portrait-2" src="images/portrait-2-placeholder.jpeg" alt="Pre-wedding portrait photo 2" />
+            <div class="photo-zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption class="photo-caption">
+            <span>Portrait Frame 02 (3:4)</span>
+            <label class="photo-upload-btn" data-no-lightbox>
+              Test Sample Photo
+              <input type="file" accept="image/*" hidden data-photo-input="img-portrait-2" />
+            </label>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP & LIVE WISHES WALL ================= -->
+  <section id="rsvp" class="section section-tinted section-border-y">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="ornament-divider ornament-divider-sm" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <span class="ornament-lotus">&#10047;</span>
+          <span class="ornament-line"></span>
+        </div>
+        <span class="eyebrow">Kindly Respond</span>
+        <h2 class="section-title">RSVP &amp; Wishes Wall</h2>
+        <p class="section-subtitle">
+          Please confirm your attendance and leave a timeless blessing for the couple below.
+        </p>
+      </div>
+
+      <div class="rsvp-card rsvp-card-luxury double-gold-frame has-filigree reveal reveal-delay-1">
+        <span class="filigree filigree-tl" aria-hidden="true"></span>
+        <span class="filigree filigree-tr" aria-hidden="true"></span>
+        <span class="filigree filigree-bl" aria-hidden="true"></span>
+        <span class="filigree filigree-br" aria-hidden="true"></span>
+        <form id="rsvp-form" name="thiviya-akhilesh-rsvp" method="POST" data-netlify="true" class="form-grid">
+          <input type="hidden" name="form-name" value="thiviya-akhilesh-rsvp" />
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="guest-name">Full Name *</label>
+              <input id="guest-name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="guest-phone">Phone / WhatsApp *</label>
+              <input id="guest-phone" name="phone" type="tel" placeholder="e.g. 012-345 6789" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="attendance">Will You Attend? *</label>
+              <select id="attendance" name="attendance" required>
+                <option value="Joyfully Accepts">Joyfully Accepts</option>
+                <option value="Regretfully Declines">Regretfully Declines</option>
+              </select>
+            </div>
+            <div class="form-group" id="pax-group">
+              <label for="pax">Number of Guests</label>
+              <select id="pax" name="pax">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5+">5+ Guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="wishes">Wishes &amp; Dietary Notes</label>
+            <textarea id="wishes" name="wishes" rows="3" placeholder="Leave a warm blessing for Thiviya &amp; Akhilesh or any dietary preferences..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-shimmer" style="width: 100%;">
+            Send RSVP &amp; Blessing
+          </button>
+
+          <div id="rsvp-status" class="rsvp-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <!-- Live Guestbook Wishes Wall -->
+      <div class="wishes-wall-wrap reveal reveal-delay-2">
+        <div class="wishes-wall-header">
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Guestbook</span>
+          <h3 class="wishes-wall-title">Warm Blessings</h3>
+        </div>
+        <div id="wishes-wall" class="wishes-wall">
+          <article class="wish-card">
+            <p class="wish-text">&ldquo;Wishing Thiviya &amp; Akhilesh a blessed, harmonious union filled with endless joy and laughter!&rdquo;</p>
+            <div class="wish-meta">
+              <span class="wish-author">Priya &amp; Raj</span>
+              <span class="wish-badge">Attending</span>
+            </div>
+          </article>
+          <article class="wish-card">
+            <p class="wish-text">&ldquo;So thrilled to celebrate this auspicious evening with both families in Port Dickson.&rdquo;</p>
+            <div class="wish-meta">
+              <span class="wish-author">Aina &amp; Hakimi</span>
+              <span class="wish-badge">Attending</span>
+            </div>
+          </article>
+          <article class="wish-card">
+            <p class="wish-text">&ldquo;May your home always be bathed in love, prosperity, and divine grace. Congratulations!&rdquo;</p>
+            <div class="wish-meta">
+              <span class="wish-author">Dr. Arjun Nair</span>
+              <span class="wish-badge">Attending</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BLESSINGS & GIFT SECTION ================= -->
+  <section id="gift" class="section">
+    <div class="container text-center">
+      <div class="gift-card double-gold-frame reveal">
+        <span class="eyebrow">With Love &amp; Gratitude</span>
+        <h2 class="section-title">Blessings &amp; Gift</h2>
+        <p class="section-subtitle">
+          Your presence and blessings are the greatest gift of all. Should you wish to send a cash gift to the couple, you may view the DuitNow QR code below.
+        </p>
+        <div class="gift-actions">
+          <button type="button" class="btn btn-lotus btn-shimmer" data-open-gift-modal>
+            Send a Wedding Gift (QR)
+          </button>
+        </div>
+        <img class="gift-decor" src="images/decor-lotus-corner.jpg" alt="" aria-hidden="true" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer footer-luxury">
+    <div class="gold-border-strip footer-gold-strip" aria-hidden="true"></div>
+    <div class="footer-om" aria-hidden="true">ॐ</div>
+    <div class="footer-monogram">Thiviya &amp; Akhilesh</div>
+    <p>Sunday, 06 June 2027 &bull; 7:00 PM &ndash; 9:00 PM &bull; Majestic Hall, Port Dickson</p>
+    <button id="replay-gate-btn" type="button" class="replay-btn">
+      &#10227; Replay Royal Opening
+    </button>
+  </footer>
+
+  <!-- ================= WEDDING GIFT QR MODAL ================= -->
+  <div id="gift-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title" hidden>
+    <div class="modal-card double-gold-frame">
+      <button id="gift-modal-close" class="modal-close" type="button" aria-label="Close popup">&times;</button>
+
+      <div class="om-symbol om-symbol-sm" aria-hidden="true">ॐ</div>
+      <h2 id="gift-modal-title" class="modal-title">Wedding Gift &amp; Blessings</h2>
+      <p class="modal-note">
+        Your presence is the greatest gift. Should you wish to bless the couple with a cash gift, you may scan the DuitNow QR below.
+      </p>
+
+      <div class="qr-box">
+        <img id="qr-image" src="images/qr-code.png" alt="DuitNow QR Code for Thiviya and Akhilesh" />
+        <div id="qr-fallback" class="qr-fallback" hidden>
+          <span class="qr-fallback-icon" aria-hidden="true">&#10047;</span>
+          <strong>DuitNow QR Slot</strong>
+          <p>Save your QR image as<br /><code>images/qr-code.png</code></p>
+        </div>
+      </div>
+
+      <div class="bank-details">
+        <div class="bank-row">
+          <span class="bank-label">Bank Name</span>
+          <span class="bank-value">Maybank (Update Bank)</span>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Account Holder</span>
+          <span class="bank-value">Thiviya / Akhilesh</span>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Account Number</span>
+          <span id="account-number" class="bank-value bank-num">1234 5678 9012</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="copy-account-btn" type="button" class="btn btn-primary btn-shimmer" data-account="123456789012">
+          Copy Account Number
+        </button>
+        <button id="gift-modal-done" type="button" class="btn btn-outline">
+          Close
+        </button>
+      </div>
+      <p id="copy-account-status" class="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Photo Lightbox" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close lightbox">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Enlarged wedding image" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>
